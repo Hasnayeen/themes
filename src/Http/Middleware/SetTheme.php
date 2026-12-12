@@ -46,7 +46,7 @@ class SetTheme
                         __('themes::themes.themes') => MenuItem::make('Themes')
                             ->label(fn () => __('themes::themes.themes'))
                             ->icon(config('themes.icon'))
-                            ->url(ThemesPage::getUrl()),
+                            ->url(fn (): string => ThemesPage::getUrl()),
                     ] : []
             );
         }
